@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ob-havo ma'lumotlari</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⛅Ob-havo</h1>
+            <p>Istalgan ob-havoni tekshiring</p>
+        </div>
+        <div class="qidirish">
+            <input class="input" type="text" placeholder="Shahar nomini yozing">
+            <button id="qidir">Qidir</button>
+        </div>
+        <div class="loading">
+            <div class="swipper"></div>
+            <p>Yuklanmoqda...</p>
+        </div>
+        <div class="error">
+            <p>Bunday ma'lumot topilmadi❌</p>
+        </div>
+        <div class="namuna">
+            <p class="lupa">🔎</p>
+            <p class="lupa-text">Shahar kiriting va ob-havoni ko'ring</p>
+        </div>
+        <div class="card">
+            <div class="card-head">
+                <h1 class="shahar">Toshkent,UZ</h1>
+                <p class="soat">shanba, 28.02.2026</p>
+            </div>
+            <div class="ob-havo">
+                <h2 class="temp">10C</h2>
+                <p class="bulut">⛅</p>
+            </div>
+            <p class="tur">Malumot</p>
+            <div class="grid">
+                <div class="card-grid">
+                    <span>💧</span>
+                    <p class="namlik">-</p>
+                    <p>Namlik</p>
+                </div>
+                <div class="card-grid">
+                    <span>🌬</span>
+                    <p class="shamol">-</p>
+                    <p>Shamol</p>
+                </div>
+                <div class="card-grid">
+                    <span>👁</span>
+                    <p class="kurish">-</p>
+                    <p>Ko'rinish</p>
+                </div>
+            </div>
+            <hr>
+            <div class="aniq">
+                <p>Sezilarli harorat</p>
+                <span class="aniq-temp">8°C</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+    <script src="./config.js"></script>
+</body>
+
+</html>
