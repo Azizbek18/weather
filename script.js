@@ -44,7 +44,7 @@ function Qidirish() {
             document.querySelector('.tur').innerText = data.weather[0].description
             document.querySelector('.namlik').innerText = `${Math.round(data.main.humidity)}%`
             document.querySelector('.shamol').innerText = `${Math.round(data.wind.speed)}m/s`
-            document.querySelector('.kurish').innerText = `${Math.round(data.visibility / 1000)}km`
+            document.querySelector('.kurish').innerText = `${(data.visibility / 1000).toFixed(2)}km`
             document.querySelector('.aniq-temp').innerText = `${Math.round(data.main.feels_like)}°C`
 
             document.querySelector('.loading').classList.remove('show')
