@@ -25,7 +25,8 @@ function bulutTanla(id) {
 }
 
 function Qidirish() {
-    let shahar = input.value
+    let shahar = input.value.trim()
+    if (!shahar) return
     document.querySelector('.loading').classList.add('show')
     document.querySelector('.namuna').style.display = 'none'
     document.querySelector('.error').classList.remove('show')
