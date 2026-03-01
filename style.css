@@ -27,7 +27,7 @@ body::before {
     max-width: 400px;
     width: 100%;
     margin: 0 auto;
-    padding: 10px;
+    padding: 20px;
 }
 
 sup {
@@ -42,6 +42,8 @@ sup {
 }
 
 .input {
+    max-width: 250px;
+    width: 100%;
     flex: 1;
     padding: 14px 18px;
     border-radius: 15px;
@@ -178,14 +180,17 @@ button {
     filter: drop-shadow(0 0 20px rgba(79, 195, 247, 0.4));
     animation: float 3s ease-in-out infinite;
 }
-hr{
+
+hr {
     opacity: 0.4;
 }
+
 @keyframes float {
-    0%{
+    0% {
         transform: translateY(0px);
     }
-    50%{
+
+    50% {
         transform: translateY(-8px);
     }
 }
@@ -226,12 +231,77 @@ hr{
     margin: 0;
     color: cyan;
 }
-.aniq-temp{
+
+.aniq-temp {
     color: white;
     font-weight: 700;
 }
+
 @keyframes aylan {
     to {
         transform: rotate(360deg);
+    }
+}
+
+@media (max-width:400px) {
+    .shahar {
+        margin: 0;
+        font-size: 25px;
+        color: white;
+    }
+
+    .card-grid span {
+        font-size: 20px;
+        margin: 0;
+        color: white;
+    }
+
+    .card-grid p {
+        font-size: 14px;
+        margin: 0;
+        color: cyan;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        padding: 10px 0px 5px;
+    }
+
+    .card {
+        background-color: rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.302);
+        border-radius: 30px;
+        padding: 20px 15px 10px;
+        margin-top: 30px;
+        display: none;
+    }
+
+    .card-grid {
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        padding: 5px 5px;
+        text-align: center;
+        border-radius: 20px;
+    }
+
+    .bulut {
+        font-size: 50px;
+        margin: 0;
+        line-height: 1;
+        filter: drop-shadow(0 0 20px rgba(79, 195, 247, 0.4));
+        animation: float 3s ease-in-out infinite;
+    }
+
+    .temp {
+        font-size: 65px;
+        margin: 0;
+        font-weight: bold;
+        color: white;
+        font-weight: 800;
+        line-height: 1;
     }
 }
