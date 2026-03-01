@@ -1,6 +1,7 @@
 let input = document.querySelector('.input')
 let qidir = document.getElementById('qidir')
 
+const kalit = '882611258dc8283040b97c27fee779fd'
 
 function Soat() {
     const soat = new Date()
@@ -31,7 +32,7 @@ function Qidirish() {
     document.querySelector('.card').classList.remove('show')
 
 
-    fetch(`https://api.openweathermap.org/data/2.5/weather?q=${shahar}&appid=${config.kalit}&units=metric`)
+    fetch(`https://api.openweathermap.org/data/2.5/weather?q=${shahar}&appid=${kalit}&units=metric`)
         .then(malumot => malumot.json())
         .then(data => {
             console.log(data);
